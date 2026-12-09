@@ -1,4 +1,4 @@
-# PostGIS — MARC21 NULL-deref DoS (`ST_GeomFromMARC21`)
+# [No Credit] PostGIS — MARC21 NULL-deref DoS (`ST_GeomFromMARC21`)
 
 **Status: ⚪ Beaten-to-it — real bug, fixed independently, never reported by us.**
 

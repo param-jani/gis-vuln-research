@@ -1,4 +1,4 @@
-# MapServer — Catastrophic regex backtracking (ReDoS) via `PropertyIsLike` filters
+# [Ongoing] MapServer — Catastrophic regex backtracking (ReDoS) via `PropertyIsLike` filters
 
 **Status: ⏳ Ongoing — reported, not yet fixed/credited.**
 

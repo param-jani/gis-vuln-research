@@ -1,4 +1,4 @@
-# MapServer — PostGIS `PropertyName` SQLi
+# [Duplicate] MapServer — PostGIS `PropertyName` SQLi
 
 **Status: 🔁 Duplicate — confirmed by us, but already reported by someone else; fix queued, not yet public.**
 

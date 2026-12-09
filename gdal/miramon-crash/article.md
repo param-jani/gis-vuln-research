@@ -1,4 +1,4 @@
-# One Negative Number in a Side File Takes Down GDAL — A Crash in the MiraMon Raster Driver
+# [Credit] One Negative Number in a Side File Takes Down GDAL — A Crash in the MiraMon Raster Driver
 
 *How an unchecked category index in a companion DBF file turns "open this image" into an uncaught C++ exception, and how it got fixed and credited within 48 hours.*
 

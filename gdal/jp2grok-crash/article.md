@@ -1,4 +1,4 @@
-# GDAL — JP2Grok driver: process abort from destroying a mutex before its ThreadPool workers join
+# [Ongoing] GDAL — JP2Grok driver: process abort from destroying a mutex before its ThreadPool workers join
 
 **Status: ⏳ Ongoing — reported, not yet fixed/credited.**
 

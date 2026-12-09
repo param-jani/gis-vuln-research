@@ -1,4 +1,4 @@
-# PostGIS — Find_Extent() SQLi
+# [No Credit] PostGIS — Find_Extent() SQLi
 
 **Status: ⚪ Beaten-to-it — real bug, fixed independently before our report, no credit possible.**
 

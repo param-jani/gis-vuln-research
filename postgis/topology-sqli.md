@@ -1,4 +1,4 @@
-# PostGIS — Topology SQLi
+# [No Credit] PostGIS — Topology SQLi
 
 **Status: ⚪ Beaten-to-it — real bug, fixed independently before our report, no credit possible.**
 

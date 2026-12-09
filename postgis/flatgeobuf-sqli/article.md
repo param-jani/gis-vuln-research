@@ -1,4 +1,4 @@
-# How One Unescaped Column Name Lets a File Drop Your Database Tables — a SQL Injection in PostGIS's FlatGeobuf Importer
+# [Credit] How One Unescaped Column Name Lets a File Drop Your Database Tables — a SQL Injection in PostGIS's FlatGeobuf Importer
 
 *Finding, reproducing, and getting credited for a SQL injection vulnerability in one of the most widely deployed spatial database extensions in the world.*
 
