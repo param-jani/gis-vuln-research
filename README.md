@@ -1,33 +1,42 @@
-# Medium Article Series — GIS Security Research
+# GIS Security Research — Findings Index
 
-Status tracker and publishing order for this write-up series. Read this before publishing anything.
+Organized by project. Each finding is labeled with its current status. Read the status before publishing or citing anything — full technical detail only exists for the ✅ Done findings; everything else is deliberately kept light until it's fixed.
 
-## Status table
+## Status legend
 
-| # | Finding | Fix status | Credit | CVE-eligible now? | Full article? |
-|---|---|---|---|---|---|
-| 1 | PostGIS — FlatGeobuf SQLi | Fixed (`bd08920`) | Yes — "MPGODMATCH" | **Yes** | `01-postgis-flatgeobuf-sqli/` |
-| 2 | GDAL — MiraMon RAT crash | Fixed (PR #15607) | Yes — named in source | **Yes** | `02-gdal-miramon-crash/` |
-| 3 | PostGIS — Topology SQLi | Fixed independently before report | No | No | mentioned in passing only, no standalone article |
-| 4 | PostGIS — Find_Extent SQLi | Fixed independently before report | No | No | mentioned in passing only, no standalone article |
-| 5 | PostGIS — MARC21 NULL-deref DoS | Fixed independently (commit `ebe770577`), never reported by us | No | No | mentioned in passing only, no standalone article |
-| 6 | GDAL — JP2Grok mutex/ThreadPool crash | **Unfixed, ongoing** | Pending | No | teaser only — `03-ongoing-teasers/` |
-| 7 | MapServer — PostGIS `PropertyName` SQLi | **Unfixed, marked duplicate, fix queued** | Unresolved, asked | No | not mentioned publicly at all yet |
-| 8 | MapServer — Oracle Spatial sibling pattern | Unconfirmed (code-only) | N/A | No | not published anywhere |
-| 9 | MapServer — `PropertyIsLike` ReDoS | **Unfixed, ongoing** | Pending | No | teaser only — `03-ongoing-teasers/` |
+| Label | Meaning |
+|---|---|
+| ✅ Done | Fixed upstream and credited to us — full write-up published |
+| ⏳ Ongoing | Reported by us, not yet fixed/credited — status-only note, no exploit detail |
+| ⚪ Beaten-to-it | Real bug, but fixed independently before (or without) our report — no credit possible |
+| 🔁 Duplicate | Confirmed by us, but someone else reported it first — fix queued upstream, not yet public |
 
-## The one rule that matters here
+## PostGIS
 
-**Full, exploit-level detail only gets published once a fix has actually shipped.** Rows 1 and 2 are the only ones cleared for that today. Everything still unfixed (rows 6, 7, 9) gets at most a vague "found it, reported it" mention — no root cause, no reproduction steps, no PoC — until a patch is public. Row 7 isn't mentioned at all yet because it's not even been publicly acknowledged as a separate issue.
+| Finding | Status | Link |
+|---|---|---|
+| FlatGeobuf SQLi (unescaped identifiers) | ✅ Done — credited as "MPGODMATCH" | [postgis/flatgeobuf-sqli/article.md](postgis/flatgeobuf-sqli/article.md) |
+| Topology SQLi | ⚪ Beaten-to-it | [postgis/topology-sqli.md](postgis/topology-sqli.md) |
+| Find_Extent() SQLi | ⚪ Beaten-to-it | [postgis/find-extent-sqli.md](postgis/find-extent-sqli.md) |
+| MARC21 NULL-deref DoS | ⚪ Beaten-to-it | [postgis/marc21-null-deref.md](postgis/marc21-null-deref.md) |
 
-This isn't about being cautious for its own sake: a full writeup for an unpatched bug in server software that's deployed right now is a live attack guide for anyone who reads it before the fix lands.
+## GDAL
 
-## Reading order
+| Finding | Status | Link |
+|---|---|---|
+| MiraMon RAT crash (#15598) | ✅ Done — credited in PR #15607 + source comment | [gdal/miramon-crash/article.md](gdal/miramon-crash/article.md) |
+| JP2Grok mutex/ThreadPool crash | ⏳ Ongoing | [gdal/jp2grok-crash/article.md](gdal/jp2grok-crash/article.md) |
 
-1. `01-postgis-flatgeobuf-sqli/article.md` — full write-up, ready to publish
-2. `02-gdal-miramon-crash/article.md` — full write-up, ready to publish
-3. `03-ongoing-teasers/article.md` — status-only, publish any time, update/replace once each underlying issue is fixed
+## MapServer
 
-## For CVE requests
+| Finding | Status | Link |
+|---|---|---|
+| PostGIS `PropertyName` SQLi | 🔁 Duplicate (GHSA-rmjj-g3j8-p473) | [mapserver/postgis-propertyname-sqli/article.md](mapserver/postgis-propertyname-sqli/article.md) |
+| `PropertyIsLike` ReDoS | ⏳ Ongoing | [mapserver/propertyislike-redos/article.md](mapserver/propertyislike-redos/article.md) |
 
-Articles 1 and 2 are both ready to serve as the "public reference" MITRE's CVE request form requires, right now — each cites a real, merged fix commit/PR plus the maintainers' own credit commit.
+## Totals
+
+- **2 done and credited** (CVE-eligible right now — these two folders are ready to cite as the "public reference" MITRE's CVE request form requires)
+- **2 ongoing** (no public detail until fixed)
+- **3 beaten-to-it** (no credit possible, documented for the record)
+- **1 formal duplicate** (confirmed independently, crediting outcome still pending)
