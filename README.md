@@ -33,10 +33,11 @@ Organized by project. Each finding is labeled with its current status tag. Read 
 |---|---|---|
 | PostGIS `PropertyName` SQLi | **[Duplicate]** — GHSA-rmjj-g3j8-p473 | [mapserver/postgis-propertyname-sqli/article.md](mapserver/postgis-propertyname-sqli/article.md) |
 | `PropertyIsLike` ReDoS | **[Ongoing]** | [mapserver/propertyislike-redos/article.md](mapserver/propertyislike-redos/article.md) |
+| MSSQL2008 driver `PropertyName` SQLi (3 occurrences) | **[Ongoing]** | [mapserver/mssql2008-propertyname-sqli/article.md](mapserver/mssql2008-propertyname-sqli/article.md) |
 
 ## Totals
 
 - **2 [Credit]** — CVE-eligible right now, ready to cite as the "public reference" MITRE's CVE request form requires
-- **2 [Ongoing]** — no public detail until fixed
+- **3 [Ongoing]** — no public detail until fixed
 - **3 [No Credit]** — documented for the record, no credit possible
 - **1 [Duplicate]** — confirmed independently, crediting outcome still pending
