@@ -25,7 +25,7 @@ Organized by project. Each finding is labeled with its current status tag. Read 
 | Finding | Tag | Link |
 |---|---|---|
 | MiraMon RAT crash (#15598) | **[Credit]** — PR #15607 + source comment | [gdal/miramon-crash/article.md](gdal/miramon-crash/article.md) |
-| JP2Grok mutex/ThreadPool crash | **[Ongoing]** | [gdal/jp2grok-crash/article.md](gdal/jp2grok-crash/article.md) |
+| JP2Grok mutex/ThreadPool crash (#15613) | **[Credit]** — PR #15627, "Closes #15613" | [gdal/jp2grok-crash/article.md](gdal/jp2grok-crash/article.md) |
 
 ## MapServer
 
@@ -37,7 +37,7 @@ Organized by project. Each finding is labeled with its current status tag. Read 
 
 ## Totals
 
-- **2 [Credit]** — CVE-eligible right now, ready to cite as the "public reference" MITRE's CVE request form requires
-- **3 [Ongoing]** — no public detail until fixed (2 of these — the ReDoS and MSSQL2008 SQLi — plus the Duplicate entry below are all pending the MapServer 8.6.7 release on 2026-12-11, with reporter credit already confirmed for the MSSQL2008/PostGIS duplicate pair)
+- **3 [Credit]** — CVE-eligible right now, ready to cite as the "public reference" MITRE's CVE request form requires
+- **2 [Ongoing]** — no public detail until fixed (both pending the MapServer 8.6.7 release on 2026-12-11, with reporter credit already confirmed for the MSSQL2008/PostGIS duplicate pair)
 - **3 [No Credit]** — documented for the record, no credit possible
 - **1 [Duplicate]** — credit confirmed, fix scheduled for 8.6.7 (2026-12-11)
