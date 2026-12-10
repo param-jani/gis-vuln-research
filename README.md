@@ -34,10 +34,12 @@ Organized by project. Each finding is labeled with its current status tag. Read 
 | PostGIS `PropertyName` SQLi | **[Duplicate]** — GHSA-rmjj-g3j8-p473, fix in 8.6.7 (2026-12-11), credit confirmed | [mapserver/postgis-propertyname-sqli/article.md](mapserver/postgis-propertyname-sqli/article.md) |
 | `PropertyIsLike` ReDoS | **[Ongoing]** | [mapserver/propertyislike-redos/article.md](mapserver/propertyislike-redos/article.md) |
 | MSSQL2008 driver `PropertyName` SQLi (3 occurrences) | **[Ongoing]** — same advisory as above (GHSA-rmjj-g3j8-p473), fix in 8.6.7 (2026-12-11), credit confirmed | [mapserver/mssql2008-propertyname-sqli/article.md](mapserver/mssql2008-propertyname-sqli/article.md) |
+| FEATUREID/RESOURCEID value injection (common expression builder) | **[Ongoing]** | [mapserver/featureid-injection/article.md](mapserver/featureid-injection/article.md) |
+| FEATUREID/RESOURCEID constraint silently bypassed (no feature-id metadata) | **[Ongoing]** | [mapserver/featureid-silent-bypass/article.md](mapserver/featureid-silent-bypass/article.md) |
 
 ## Totals
 
 - **3 [Credit]** — CVE-eligible right now, ready to cite as the "public reference" MITRE's CVE request form requires
-- **2 [Ongoing]** — no public detail until fixed (both pending the MapServer 8.6.7 release on 2026-12-11, with reporter credit already confirmed for the MSSQL2008/PostGIS duplicate pair)
+- **4 [Ongoing]** — no public detail until fixed (2 of these pending the MapServer 8.6.7 release on 2026-12-11, with reporter credit already confirmed for the MSSQL2008/PostGIS duplicate pair; the two FEATUREID findings are newly reported, distinct bugs in the same source area — not duplicates of each other or anything else tracked here)
 - **3 [No Credit]** — documented for the record, no credit possible
 - **1 [Duplicate]** — credit confirmed, fix scheduled for 8.6.7 (2026-12-11)
