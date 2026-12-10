@@ -31,13 +31,13 @@ Organized by project. Each finding is labeled with its current status tag. Read 
 
 | Finding | Tag | Link |
 |---|---|---|
-| PostGIS `PropertyName` SQLi | **[Duplicate]** — GHSA-rmjj-g3j8-p473 | [mapserver/postgis-propertyname-sqli/article.md](mapserver/postgis-propertyname-sqli/article.md) |
+| PostGIS `PropertyName` SQLi | **[Duplicate]** — GHSA-rmjj-g3j8-p473, fix in 8.6.7 (2026-12-11), credit confirmed | [mapserver/postgis-propertyname-sqli/article.md](mapserver/postgis-propertyname-sqli/article.md) |
 | `PropertyIsLike` ReDoS | **[Ongoing]** | [mapserver/propertyislike-redos/article.md](mapserver/propertyislike-redos/article.md) |
-| MSSQL2008 driver `PropertyName` SQLi (3 occurrences) | **[Ongoing]** | [mapserver/mssql2008-propertyname-sqli/article.md](mapserver/mssql2008-propertyname-sqli/article.md) |
+| MSSQL2008 driver `PropertyName` SQLi (3 occurrences) | **[Ongoing]** — same advisory as above (GHSA-rmjj-g3j8-p473), fix in 8.6.7 (2026-12-11), credit confirmed | [mapserver/mssql2008-propertyname-sqli/article.md](mapserver/mssql2008-propertyname-sqli/article.md) |
 
 ## Totals
 
 - **2 [Credit]** — CVE-eligible right now, ready to cite as the "public reference" MITRE's CVE request form requires
-- **3 [Ongoing]** — no public detail until fixed
+- **3 [Ongoing]** — no public detail until fixed (2 of these — the ReDoS and MSSQL2008 SQLi — plus the Duplicate entry below are all pending the MapServer 8.6.7 release on 2026-12-11, with reporter credit already confirmed for the MSSQL2008/PostGIS duplicate pair)
 - **3 [No Credit]** — documented for the record, no credit possible
-- **1 [Duplicate]** — confirmed independently, crediting outcome still pending
+- **1 [Duplicate]** — credit confirmed, fix scheduled for 8.6.7 (2026-12-11)

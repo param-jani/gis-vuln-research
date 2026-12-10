@@ -1,6 +1,8 @@
 # [Ongoing] MapServer — Unauthenticated SQL Injection via OGC Filter PropertyName (MSSQL2008 driver)
 
-**Status: ⏳ Ongoing — reported, not yet fixed/credited.**
+**Status: ⏳ Ongoing — reported, fix scheduled for MapServer 8.6.7 (2026-12-11), reporter credit confirmed.**
+
+Update (2026-12-10): maintainer identified this as the same underlying issue as GHSA-rmjj-g3j8-p473 (the duplicate PostGIS `PropertyName` SQLi finding below). Fix landing in MapServer 8.6.7, due 2026-12-11. Confirmed: "I'll add you as a credited reporter on that advisory."
 
 **CWE-89 (SQL Injection)**
 
